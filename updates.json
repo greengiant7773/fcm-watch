@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-04",
+    "region": "us",
+    "flag": "flags/us.png",
+    "regionLabel": "US",
+    "title": "Administrative Detention of Tobacco Products",
+    "body": "The Food and Drug Administration is proposing to establish requirements for the administrative detention of tobacco products believed to be adulterated or misbranded under the Federal Food, Drug, and ",
+    "link": "https://www.federalregister.gov/documents/2026/12/04/2026-24659/administrative-detention-of-tobacco-products"
+  },
+  {
     "date": "2026-11-30",
     "region": "us",
     "flag": "flags/us.png",
