@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-17",
+    "region": "us",
+    "flag": "flags/us.png",
+    "regionLabel": "US",
+    "title": "Medical Devices; Clinical Chemistry and Clinical Toxicology Devices; Classification of the Integrated Continuous Glucose Monitoring System With Sensor Containing Dexamethasone (or One of Its Ester Forms)",
+    "body": "The Food and Drug Administration (FDA) is classifying the integrated continuous glucose monitoring system with sensor containing dexamethasone (or one of its ester forms) into class II (special contro",
+    "link": "https://www.federalregister.gov/documents/2026/12/17/2026-25662/medical-devices-clinical-chemistry-and-clinical-toxicology-devices-classification-of-the-integrated"
+  },
+  {
     "date": "2026-12-16",
     "region": "us",
     "flag": "flags/us.png",
@@ -79,14 +88,5 @@
     "title": "Compounding Animal Drugs From Bulk Drug Substances: Compounding Under CGMP in Federally-Registered Facilities; Draft Guidance for Industry; Extension of Comment Period",
     "body": "The Food and Drug Administration (FDA or the Agency) is extending the comment period for the notice of availability that appeared in the Federal Register of August 28, 2026. In the notice, FDA request",
     "link": "https://www.federalregister.gov/documents/2026/11/25/2026-23995/compounding-animal-drugs-from-bulk-drug-substances-compounding-under-cgmp-in-federally-registered"
-  },
-  {
-    "date": "2026-11-17",
-    "region": "us",
-    "flag": "flags/us.png",
-    "regionLabel": "US",
-    "title": "Rulemaking To Provide That N-acetyl-L-cysteine Is Not Excluded From the Dietary Supplement Definition",
-    "body": "The Food and Drug Administration (FDA or we) is proposing to issue a regulation finding that N-acetyl-L-cysteine (NAC) is not excluded from the dietary supplement definition in the Federal Food, Drug,",
-    "link": "https://www.federalregister.gov/documents/2026/11/17/2026-23351/rulemaking-to-provide-that-n-acetyl-l-cysteine-is-not-excluded-from-the-dietary-supplement"
   }
 ]
