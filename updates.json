@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-22",
+    "region": "us",
+    "flag": "flags/us.png",
+    "regionLabel": "US",
+    "title": "Revocation of Food Standards for Milk and Cream, Cheeses and Related Cheese Products, and Frozen Desserts",
+    "body": "The Food and Drug Administration (FDA or we) is revoking 12 standards for dairy products. FDA is taking this action because we have determined that these standards are no longer necessary to promote h",
+    "link": "https://www.federalregister.gov/documents/2026/12/22/2026-26055/revocation-of-food-standards-for-milk-and-cream-cheeses-and-related-cheese-products-and-frozen"
+  },
+  {
     "date": "2026-12-21",
     "region": "us",
     "flag": "flags/us.png",
@@ -79,14 +88,5 @@
     "title": "Sunlamp Products; Amendment to Performance Standard",
     "body": "The Food and Drug Administration (FDA, we, or the Agency) is issuing a final rule to amend the electronic product performance standard for sunlamp products and ultraviolet (UV) lamps intended for use ",
     "link": "https://www.federalregister.gov/documents/2026/12/08/2026-24834/sunlamp-products-amendment-to-performance-standard"
-  },
-  {
-    "date": "2026-12-07",
-    "region": "us",
-    "flag": "flags/us.png",
-    "regionLabel": "US",
-    "title": "Donald Nchamukong: Final Debarment Order",
-    "body": "The Food and Drug Administration (FDA or the Agency) is issuing an order under the Federal Food, Drug, and Cosmetic Act (FD&C Act) debarring Donald Nchamukong for a period of 5 years from importing or",
-    "link": "https://www.federalregister.gov/documents/2026/12/07/2026-24727/donald-nchamukong-final-debarment-order"
   }
 ]
